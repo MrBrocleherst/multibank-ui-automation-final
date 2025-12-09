@@ -3,6 +3,11 @@ package com.multibank.framework.pages;
 import com.multibank.framework.base.BasePage;
 import org.openqa.selenium.By;
 
+/*
+ * This class represents the trade page.
+ * For some reason, the xpath and cssSelector in this class don't work,
+ * I haven't been able to figure out why yet.
+ */
 public class TradePage extends BasePage {
 
     private By btcChart = By.cssSelector("canvas[data-name='pane-top-canvas']");

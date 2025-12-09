@@ -3,6 +3,9 @@ package com.multibank.framework.pages;
 import com.multibank.framework.base.BasePage;
 import org.openqa.selenium.By;
 
+/*
+ * This class represents the login page.
+ */
 public class LoginPage extends BasePage {
 
     private By emailInput = By.name("email");

@@ -3,6 +3,9 @@ package com.multibank.framework.pages;
 import com.multibank.framework.base.BasePage;
 import org.openqa.selenium.By;
 
+/*
+ * This class represents the dashboard page.
+ */
 public class DashboardPage extends BasePage {
 
     private By topNav = By.cssSelector("nav");
