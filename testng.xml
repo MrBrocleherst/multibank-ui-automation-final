@@ -1,0 +1,13 @@
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="multibank-suite" parallel="tests" thread-count="2">
+  <listeners>
+    <listener class-name="com.multibank.framework.listeners.TestListener"/>
+  </listeners>
+  <test name="functional-tests">
+    <classes>
+      <class name="com.multibank.tests.NavigationLayoutTest"/>
+      <class name="com.multibank.tests.TradeFlowTest"/>
+      <class name="com.multibank.tests.StringFrequencyTest"/>
+    </classes>
+  </test>
+</suite>
