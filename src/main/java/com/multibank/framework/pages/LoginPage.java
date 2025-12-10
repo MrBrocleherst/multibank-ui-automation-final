@@ -1,3 +1,8 @@
+/*
+  Test Assignment for Company MultiBank.io
+  Author: Edem Seitasanov
+  Watermark: Not for distribution
+*/
 package com.multibank.framework.pages;
 
 import com.multibank.framework.base.BasePage;

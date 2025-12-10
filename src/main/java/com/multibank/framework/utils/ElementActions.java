@@ -1,3 +1,8 @@
+/*
+  Test Assignment for Company MultiBank.io
+  Author: Edem Seitasanov
+  Watermark: Not for distribution
+*/
 package com.multibank.framework.utils;
 
 import com.multibank.framework.driver.DriverFactory;

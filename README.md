@@ -22,3 +22,6 @@ Replace placeholder selectors with live ones from the site as needed.
    mvn clean test -Dbrowser=firefox -Dheadless=true
 4. Allure (if installed):
    allure serve target/allure-results
+
+> **Note:** This project was created as a technical test assignment for Company MultiBank.io
+> Author: Edem Seitasanov. Not for distribution.
